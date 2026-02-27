@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>milaPOS</title>
+    <link
+      rel="stylesheet"
+      href="node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+  </head>
+  <body>
+    <nav class="navbar navbar-dark bg-dark px-3">
+      <span class="navbar-brand">milaPOS</span>
+    </nav>
+
+    <div class="container-fluid mt-3">
+      <div class="row">
+        <div class="col-8">
+          <div class="card">
+            <div class="card-header">Products</div>
+            <div id="products-grid" class="card-body">Products here</div>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="card">
+            <div class="card-header">Cart</div>
+            <div id="cart-list" class="card-body">Cart here</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script>
+    window.exports = {};
+  </script>
+  <script src="dist/renderer.js"></script>
+</html>
